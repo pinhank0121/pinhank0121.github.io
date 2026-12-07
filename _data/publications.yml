@@ -2,7 +2,8 @@ main:
   - title: "Expanding the Role of Diffusion Models for Robust Classifier Training"
     authors: <strong>Pin-Han Huang</strong>, Shang-Tse Chen<sup>†</sup>, Hsuan-Tien Lin<sup>†</sup>
     conference_short: NeurIPS
-    pdf: ./assets/files/DRA_NeurIPS_2026_camera.pdf
+    arxiv: https://arxiv.org/abs/2602.19931
+    openreview: https://openreview.net/forum?id=oRtG25ar63
     code: https://github.com/pinhank0121/DRA
     conference: NeurIPS 2026
     venue_color: "#7B1FA2"
